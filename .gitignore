@@ -1,0 +1,5 @@
+# Dentro de la carpeta del proyecto, crea un archivo .gitignore
+echo ".vscode/
+*.log
+.DS_Store
+Thumbs.db" > .gitignore

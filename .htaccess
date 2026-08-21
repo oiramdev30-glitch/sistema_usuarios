@@ -1,0 +1,7 @@
+# .htaccess (raíz del proyecto)
+# ---------------------------------------------------------------------
+# Buena práctica de seguridad: evita que alguien liste el contenido de
+# las carpetas del servidor navegando directamente a, por ejemplo,
+# http://localhost/proyecto/classes/
+# ---------------------------------------------------------------------
+Options -Indexes

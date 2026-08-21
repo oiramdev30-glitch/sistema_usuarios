@@ -1,0 +1,10 @@
+# Bloquea el acceso directo por navegador a esta carpeta.
+# Solo el propio código PHP (require_once) puede leer estos archivos;
+# nadie debería poder escribir, por ejemplo, la URL
+# http://localhost/proyecto/config/config.php y ver su contenido.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>
